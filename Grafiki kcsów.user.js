@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Grafiki kcsów
-// @version      2.0
+// @version      2.1
 // @description  Zamienia grafikę kamieni czerwonego smoka (i opcjonalnie zwykłych kamieni teleportujących) prowadzących na mapę z e2 (lub najbliższą jej dostępną) albo przedsionek tytana/kolosa na grafikę tego potwora
 // @match        https://*.margonem.pl/
 // @author       Bancewald
