@@ -196,7 +196,7 @@
         "Margoria - Sala Królewska": { label: "MORTH", file: "e2/krasnolud_boss.gif" }, // Morthen
         "Grota Samotnych Dusz p.6": { label: "OHYD", file: "e2/ugrape2.gif" }, // Żelazoręki Ohydziarz
         "Zapomniany Święty Gaj p.2": { label: "WIDMO", file: "e2/lesne_widmo.gif" }, // Leśne Widmo
-        "Kamienna Strażnica - wsch. baszta zasypany tunel": { label: "GOPLA", file: "e2/goplana.gif" }, // Goplana
+        "Kamienna Strażnica - Sala Chwały": { label: "GOPLA", file: "e2/goplana.gif" }, // Goplana
         "Zagrzybiałe Ścieżki p.3": { label: "GNOM", file: "e2/gnom_figlid.gif" }, // Gnom Figlid
         "Dolina Centaurów": { label: "ZYFRYD", file: "e2/cent-zyfryd.gif" }, // Centaur Zyfryd
         "Las Dziwów": { label: "KAMBI", file: "e2/kambion.gif" }, // Kambion
